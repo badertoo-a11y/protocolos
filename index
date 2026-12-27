@@ -1,0 +1,17 @@
+ProtocolOS
+A personal Android app for daily health routines, meals and a household pantry list. Privacy policy, updated December 26, 2026.
+
+What the app stores
+Your routines, check-ins, meals, pantry and settings are stored only on your phone. They are not sent to the developer or any server.
+
+Google sign-in and Google Sheets
+If you turn on the shared shopping list, the app asks to use your Google account to read and write one Google Sheet that holds the pantry list (item names and whether each is OK, low or out). It uses that access for nothing else, and you can sign out in the app's settings or remove access at myaccount.google.com/permissions.
+
+Calendar
+With your permission the app reads and writes events on your phone's calendar to plan routine times. That stays between the app and your calendar.
+
+Sharing and selling
+No data is sold, shared with third parties, or used for advertising. There are no analytics or trackers.
+
+Contact
+Questions: badertoo@gmail.com
